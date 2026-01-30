@@ -1,0 +1,83 @@
+.customer-section {
+  padding: 4rem 2rem;
+  text-align: center;
+  color: white;
+  background: transparent;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.customer-heading {
+  font-size: 2.5rem;
+  text-transform: uppercase;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 3rem;
+  text-shadow: 0 0 10px #000000aa;
+}
+
+/* Row-Style Grid with wrapping */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+/* Framed Customer Card */
+.card {
+  width: 340px;
+  transition: transform 0.4s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card-frame {
+  background: rgba(255, 255, 255, 0.07);
+  border: 2px solid rgba(255, 255, 255, 0.2); /* Frame border */
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+  overflow: hidden;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Profile Image */
+.profile-img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+/* Text Feedback */
+.text h3 {
+  margin: 0.4rem 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.text p {
+  font-size: 1rem;
+  opacity: 0.85;
+  color: #ddd;
+  padding: 0 0.5rem;
+}
+
+/* AOS animation fallback */
+[data-aos] {
+  opacity: 0;
+  transition-property: opacity, transform;
+}
+
+[data-aos].aos-animate {
+  opacity: 1;
+  transform: translateY(0);
+}

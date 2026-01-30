@@ -1,0 +1,73 @@
+.postcar-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #121212, #1e1e1e);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem;
+}
+
+.postcar-form {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2.5rem;
+  border-radius: 14px;
+  width: 100%;
+  max-width: 500px;
+  color: white;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+}
+
+.postcar-form h2 {
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #ffffff;
+  text-shadow: 0 0 10px #ff6600aa;
+}
+
+.postcar-form input,
+.postcar-form textarea {
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 12px;
+  border-radius: 6px;
+  border: none;
+  background: rgba(255,255,255,0.1);
+  color: white;
+}
+
+.postcar-form button {
+  padding: 12px;
+  width: 100%;
+  background-color: #ff6600;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.postcar-form button:hover {
+  background-color: #e65c00;
+}
+
+.car-preview {
+  width: 100%;
+  max-height: 200px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+}
+
+.submit-msg {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.success {
+  color: #00ff90;
+}
+
+.error {
+  color: #ff4d4d;
+}

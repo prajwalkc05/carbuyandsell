@@ -1,0 +1,168 @@
+.animated-card {
+  background-color: rgba(255, 255, 255, 0.12);
+  padding: 2rem;
+  border-radius: 16px;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(12px);
+  color: #fff;
+}
+
+.animated-input {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  outline: none;
+}
+
+.animated-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #ff6600, #ff9900);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.animated-message {
+  margin-top: 1rem;
+  text-align: center;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.success {
+  background-color: rgba(0, 255, 0, 0.2);
+  color: #00ff00;
+}
+
+.error {
+  background-color: rgba(255, 0, 0, 0.2);
+  color: #ff4444;
+}
+.login-page {
+  background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #0f2027);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+.login-card {
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5);
+  width: 90%;
+  max-width: 400px;
+  color: white;
+  animation: fadeIn 1s ease;
+}
+
+/* Fade in effect */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+}
+
+.login-card h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  border: none;
+  background-color: rgba(255, 255, 255, 0.15);
+  color: white;
+  outline: none;
+}
+
+.password-field {
+  position: relative;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 18px;
+  color: white;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #ff6600;
+  font-weight: bold;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #ff4400;
+}
+
+.message {
+  text-align: center;
+  margin-top: 1rem;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.success {
+  background-color: rgba(0, 255, 0, 0.1);
+  color: #00ff8c;
+}
+
+.error {
+  background-color: rgba(255, 0, 0, 0.2);
+  color: #ff4c4c;
+}
+
+.toggle-register {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.toggle-register span {
+  color: #00c3ff;
+  cursor: pointer;
+  font-weight: bold;
+}
